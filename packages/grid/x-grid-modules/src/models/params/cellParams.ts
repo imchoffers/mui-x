@@ -47,11 +47,6 @@ export interface CellParams {
 /**
  * Alias of CellParams.
  */
-export type RowParams = Omit<CellParams, 'value'>;
-
-/**
- * Alias of CellParams.
- */
 export type ValueGetterParams = CellParams;
 
 /**
